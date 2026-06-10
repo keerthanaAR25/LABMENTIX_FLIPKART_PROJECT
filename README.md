@@ -1,5 +1,5 @@
 # CustomerPulse AI
-#An Intelligent Customer Satisfaction Prediction and Service Analytics System for E-Commerce
+An Intelligent Customer Satisfaction Prediction and Service Analytics System for E-Commerce
 
 ## Project Overview
 
